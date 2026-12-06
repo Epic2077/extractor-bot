@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# EasyOCR backend: Persian (fa) + English (en) out of the box, no system
+# binary required. First run downloads detection/recognition models (~100 MB).
+easyocr>=1.7.1

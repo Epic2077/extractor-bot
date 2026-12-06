@@ -1,0 +1,23 @@
+# Environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OCR data (downloaded, not versioned)
+tessdata/
+
+# Runtime artifacts
+tmp/
+samples/
+*.zip

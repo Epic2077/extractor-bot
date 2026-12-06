@@ -1,0 +1,10 @@
+# Core bot + PDF extraction. Python 3.10+
+python-telegram-bot>=21.6,<22
+PyMuPDF>=1.24.0
+Pillow>=10.0
+pytesseract>=0.3.10
+python-dotenv>=1.0
+numpy>=1.24
+
+# Optional, much more accurate OCR backend (large download: pulls torch):
+#   pip install -r requirements-easyocr.txt
